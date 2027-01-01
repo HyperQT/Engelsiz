@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Windows betikleri CRLF ister.
+*.cmd text eol=crlf

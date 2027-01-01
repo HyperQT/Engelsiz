@@ -1,0 +1,35 @@
+ENGELSİZ
+Discord, Roblox ve engelli siteleri VPN'siz açar.
+
+
+KURULUM
+
+1. Zip'e sağ tıkla, "Tümünü ayıkla" de.
+2. Çıkan klasördeki Engelsiz.exe'yi aç.
+   Windows "Bilgisayarınızı korudu" derse: Ek bilgi > Yine de çalıştır.
+   (Program imzalı olmadığı için sorar.)
+3. "Bütün programlar" kutusundaki Kur düğmesine bas, Windows sorunca Evet de.
+4. Büyük düğme yeşil olunca tarayıcıyı, Discord'u ve Roblox'u tamamen
+   kapatıp aç. Hepsi bu kadar.
+
+Bilgisayar açılınca kendiliğinden çalışır, pencereyi açman gerekmez.
+Kurduktan sonra indirdiğin klasörü silebilirsin; pencereyi Başlat
+menüsünden "Engelsiz" yazarak açarsın.
+
+
+BİLMEN GEREKENLER
+
+- Engelsiz bilgisayarın DNS ayarını kendine çevirir. Kaldır düğmesi eski
+  ayarı geri getirir.
+- VPN değildir: IP adresini ya da konumunu gizlemez, interneti yavaşlatmaz.
+- Şifreli bağlantıların içini göremez. Girdiğin bazı sitelerin adı bu
+  bilgisayardaki kayıt dosyalarına yazılır, hiçbir yere gönderilmez.
+- Engelli bir sitenin gerçek adresi Yandex'in DNS'ine, olmazsa
+  Cloudflare'e sorulur. Diğer siteler her zamanki DNS'ine sorulur.
+
+
+SORUN ÇIKARSA
+
+- Bir program hâlâ giremiyorsa onu tamamen kapatıp yeniden aç.
+- Düğme turuncuysa altında nedeni yazar. Ayrıntısı Kayıt sayfasında.
+- Tamamen silmek için: Windows Ayarlar > Uygulamalar > Engelsiz > Kaldır.

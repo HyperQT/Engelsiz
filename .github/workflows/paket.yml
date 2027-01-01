@@ -1,0 +1,59 @@
+name: Paket
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dene:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Motor testleri
+        run: node --test
+      - name: Paketi yap
+        shell: powershell
+        run: .\paketle.ps1
+      - name: Kur, dene, sil
+        timeout-minutes: 6
+        shell: powershell
+        run: .\test\kurulum.ps1 -Zip (Get-Item dagitim\Engelsiz-*.zip).FullName
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paket
+          path: dagitim/*.zip
+          compression-level: 0
+          if-no-files-found: error
+
+  yayinla:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: dene
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: paket
+          path: paket-zip
+      - name: Sürümü yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd paket-zip
+          zip=$(ls Engelsiz-*.zip)
+          test "$zip" = "Engelsiz-${GITHUB_REF_NAME#v}.zip"
+          {
+            cat ../paket/SURUM-NOTU.md
+            echo
+            echo "SHA-256: \`$(sha256sum "$zip" | cut -d' ' -f1)\`"
+          } > ../not.md
+          gh release create "$GITHUB_REF_NAME" "$zip" --repo "$GITHUB_REPOSITORY" --title "Engelsiz ${GITHUB_REF_NAME#v}" --notes-file ../not.md
