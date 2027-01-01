@@ -1,5 +1,5 @@
 ENGELSİZ
-Discord, Roblox ve engelli siteleri VPN'siz açar.
+Windows için açık kaynaklı DNS ve bağlantı aracı.
 
 
 KURULUM
@@ -9,7 +9,7 @@ KURULUM
    Windows "Bilgisayarınızı korudu" derse: Ek bilgi > Yine de çalıştır.
    (Program imzalı olmadığı için sorar.)
 3. "Bütün programlar" kutusundaki Kur düğmesine bas, Windows sorunca Evet de.
-4. Büyük düğme yeşil olunca tarayıcıyı, Discord'u ve Roblox'u tamamen
+4. Büyük düğme yeşil olunca açık olan tarayıcıyı ve programları tamamen
    kapatıp aç. Hepsi bu kadar.
 
 Bilgisayar açılınca kendiliğinden çalışır, pencereyi açman gerekmez.
@@ -33,3 +33,10 @@ SORUN ÇIKARSA
 - Bir program hâlâ giremiyorsa onu tamamen kapatıp yeniden aç.
 - Düğme turuncuysa altında nedeni yazar. Ayrıntısı Kayıt sayfasında.
 - Tamamen silmek için: Windows Ayarlar > Uygulamalar > Engelsiz > Kaldır.
+
+
+SORUMLULUK
+
+Engelsiz olduğu gibi sunulur, garantisi yoktur. Yaşadığın yerin yasalarına
+uymak senin sorumluluğundadır. Adı geçen hizmetlerle bir bağı yoktur.
+Lisans: MIT (LISANS.txt).

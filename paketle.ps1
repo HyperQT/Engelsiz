@@ -14,6 +14,7 @@ $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
 if ($LASTEXITCODE -ne 0) { throw "Derleme basarisiz." }
 
 Copy-Item engelsiz.js, package.json $app
+Copy-Item LICENSE "$app\LISANS.txt"
 foreach ($name in "dns", "kayit-bolucu", "kopru", "proxy", "siteler", "sni", "temiz-dns", "tunel", "yontem") {
   Copy-Item "lib\$name.js" "$app\lib"
 }
